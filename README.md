@@ -1,5 +1,5 @@
 # 💫 About Me:
-❤️ Making Minecraft servers<br>🤓 I use arch btw<br>🍣 I like sushi<br>🍕 Im italian<br><br>❤️ 🐱
+❤️ Making Minecraft servers<br>👆 I use arch btw<br>🍣 I like sushi<br>🍕 Im italian<br><br>❤️ 🐱
 
 
 # 💻 Tech Stack:
