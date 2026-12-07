@@ -1,7 +1,7 @@
 {
- "key": "c5568dc3",
+ "key": "53cbb105",
  "stars": 0,
- "contributions": 132,
+ "contributions": 133,
  "repos": 1,
  "followers": 1,
  "languages": [],
@@ -82,11 +82,15 @@
   ],
   [
    {
-    "c": 7,
+    "c": 8,
     "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
     "today": true
    },
-   null,
    null,
    null,
    null,
